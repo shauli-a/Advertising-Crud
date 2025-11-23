@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1,
+    "Title": "4 badroom appartment",
+    "Description": "4 badroom appartment fro sell",
+    "Price": 3055220,
+    "Address": "petah tiqwa",
+    "PostedDate": "2025-11-10T00:00:00Z"
+  },
+  {
+    "Id": 4,
+    "Title": "car for sell",
+    "Description": "black sport car",
+    "Price": 80000,
+    "Address": "ramat gan ",
+    "PostedDate": "2025-11-23T10:05:28.461Z"
+  },
+  {
+    "Id": 5,
+    "Title": "string",
+    "Description": "string",
+    "Price": 0,
+    "Address": "string",
+    "PostedDate": "2025-11-23T12:08:38.341Z"
+  },
+  {
+    "Id": 6,
+    "Title": "string",
+    "Description": "string",
+    "Price": 5000,
+    "Address": "string",
+    "PostedDate": "2025-11-23T00:00:00Z"
+  },
+  {
+    "Id": 9,
+    "Title": "string",
+    "Description": "string",
+    "Price": 500,
+    "Address": "string",
+    "PostedDate": "2025-11-23T00:00:00Z"
+  },
+  {
+    "Id": 11,
+    "Title": "eee",
+    "Description": "eee",
+    "Price": 0,
+    "Address": "eee",
+    "PostedDate": "2025-11-23T00:00:00Z"
+  },
+  {
+    "Id": 12,
+    "Title": "my test",
+    "Description": "",
+    "Price": 500,
+    "Address": "my",
+    "PostedDate": "2025-11-23T00:00:00Z"
+  }
+]
